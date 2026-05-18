@@ -1,0 +1,18 @@
+# the content not upload to the Git
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# macOS system files
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# VSCode/Cursor settings
+.vscode/
+
+# Environment variables
+.env
